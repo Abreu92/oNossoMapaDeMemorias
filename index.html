@@ -1,0 +1,39 @@
+<!--
+index.html
+- Main HTML file for the Valentine's Day map
+- Loads Leaflet from CDN, links style.css and main.js
+- Contains a full-screen map container
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Nosso Mapa de Memórias</title>
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map"></div>
+  <button id="envelope-btn" title="Mensagem"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.708 2.825L15 11.105V5.383zm-.034 6.876-5.428-3.26L8 9.583l-.538-.584-5.428 3.26A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741zM1 11.105l4.708-2.897L1 5.383v5.722z"/></svg></button>
+  <div id="envelope-overlay" class="envelope-overlay" style="display:none;">
+    <div id="envelope-message">
+      <div class="envelope-message-content">
+        <span id="close-envelope">&times;</span>
+        <p>Meu amor,<br><br>
+      Se estás a ler isto, é porque chegaste ao nosso mapa. E acho que isso diz muito sobre nós. A nossa história não é feita de um único momento grandioso, é feita de pequenos pontos espalhados no tempo, lugares que guardam risos, conversas longas, abraços apertados e olhares que disseram tudo sem precisar de palavras.<br><br>
+      Cada marca neste mapa representa muito mais do que um sítio. Representa quem éramos naqueles dias. Representa o que sentimos. Representa como fomos crescendo, aprendendo e construindo algo que hoje é tão nosso.<br><br>
+      Quis fazer isto para ti porque a nossa história merece ser vista, lembrada e celebrada. Merece ser revisitada vezes sem conta. E porque tu mereces sentir, todos os dias, o quanto és importante para mim.<br><br>
+      Neste Dia dos Namorados, quero que saibas que o meu lugar favorito no mundo não é nenhum dos pontos deste mapa… é ao teu lado. Seja em que coordenadas for.<br><br>
+      Obrigado por cada memória. E por todas as que ainda vamos criar.<br><br>
+      Eu amo-te. Hoje, amanhã e em todos os caminhos que decidirmos traçar juntos.<br><br>
+      Sempre teu,<br>Alexandre</p>
+      </div>
+    </div>
+  </div>
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
