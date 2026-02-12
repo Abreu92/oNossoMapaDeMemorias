@@ -121,7 +121,7 @@ const locations = [
             { src: 'ImagesMoita/Dormir.jpeg', caption: 'Tu a dormires bem fofinha.' },
             { src: 'ImagesMoita/Cafe.jpeg', caption: 'Bem de boa no café do parque.' },
             { src: 'ImagesMoita/CabeloCoisado.jpeg', caption: 'Amor??? O que se passou aqui?????.' },
-            { src: 'ImagesMoita/Nochao.jpeg', caption: 'Só porque gostas desta foto.' },
+            { src: 'ImagesMoita/NoChao.jpeg', caption: 'Só porque gostas desta foto.' },
             { src: 'ImagesMoita/Action.jpeg', caption: 'Hot couple sentados á porta do action.' },
             { src: 'ImagesMoita/FestaMoita.jpeg', caption: 'Bem malucinhos na festa da Moita.' },
             { src: 'ImagesMoita/Kanguru.jpeg', caption: 'Bem chill no Kanguro.' },
